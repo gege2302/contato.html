@@ -1,89 +1,31 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato</title>
-  <style>
-    /* Estilo CSS do formulário */
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f2f2f2;
-      margin: 0;
-      padding: 0;
-    }
-
-    .form-container {
-      width: 400px;
-      background: white;
-      margin: 50px auto;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-
-    h2 {
-      text-align: center;
-      color: #333;
-    }
-
-    label {
-      display: block;
-      margin-top: 10px;
-      font-weight: bold;
-    }
-
-    input[type="text"],
-    input[type="tel"],
-    textarea {
-      width: 100%;
-      padding: 8px;
-      margin-top: 5px;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-      box-sizing: border-box;
-    }
-
-    textarea {
-      height: 100px;
-    }
-
-    button {
-      background-color: #4CAF50;
-      color: white;
-      padding: 10px 20px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      margin-top: 15px;
-      width: 100%;
-    }
-
-    button:hover {
-      background-color: #45a049;
-    }
-  </style>
+	<title>Contato</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
+	<header>
+		<div class="logo">
+    			<img src="https://agenciastatus.com.br/imgs/logo_status.png">
+		</div>
+		<nav>
+			<ul>
+				<li><a href="layout.html">Inicio</a></li>
+				<li><a href="sobre.html">Sobre nós</a></li>
+				<li><a href="contato.html">Contato</a></li>
+			</ul>
+		</nav>
+	</header>
 
-  <div class="form-container">
-    <h2>Formulário de Contato</h2>
-    <form action="#" method="post">
-      <label for="nome">Nome:</label>
-      <input type="text" id="nome" name="nome" required>
+	<div class="content" id="contato">
+		<h1>Contato</h1>
 
-      <label for="assunto">Assunto:</label>
-      <input type="text" id="assunto" name="assunto" required>
-
-      <label for="telefone">Telefone:</label>
-      <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx">
-
-      <label for="mensagem">Mensagem:</label>
-      <textarea id="mensagem" name="mensagem" required></textarea>
-
-      <button type="submit">Enviar</button>
-    </form>
-  </div>
-
-</body>
-</html>
+		<form>
+			<input type="text" name="nome" placeholder="Seu nome">
+			<input type="text" name="email" placeholder="Seu e-mail">
+			<input type="text" name="telefone" placeholder="Telefone">	
+			<textarea name="mensagem" placeholder="Sua mensagem"></textarea>
+			<input type="submit" name="enviar" value="Enviar">
+		</form>
+	</div>
